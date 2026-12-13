@@ -1,0 +1,144 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* tnq_dashboard_itos
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0-20261203\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-06 07:55+0000\n"
+"PO-Revision-Date: 2026-12-06 07:55+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard.source,description:tnq_dashboard_itos.src_itos_assignments_by_role
+msgid "Active project assignments per role."
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard.source,description:tnq_dashboard_itos.src_itos_projects_by_engagement
+msgid "Active projects by contract type (T&M, fixed price, ODC, internal)."
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard.source,name:tnq_dashboard_itos.src_itos_assignments_by_role
+msgid "Active staffing by role"
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard,name:tnq_dashboard_itos.template_itos_bu_manager
+msgid "Business unit manager"
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard,name:tnq_dashboard_itos.template_itos_cto_board
+msgid "CTO / Board"
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard,description:tnq_dashboard_itos.template_itos_cto_board
+msgid ""
+"Company-wide revenue, cost structure, utilization, performance and skills."
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:ir.module.module,summary:base.module_tnq_dashboard_itos
+msgid ""
+"Dashboard templates for IT outsourcing: delivery, BU P&L, CTO/board, people "
+"& skills"
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard.source,category:tnq_dashboard_itos.src_itos_assignments_active
+#: model:tnq.dashboard.source,category:tnq_dashboard_itos.src_itos_assignments_by_role
+#: model:tnq.dashboard.source,category:tnq_dashboard_itos.src_itos_hours_by_month
+#: model:tnq.dashboard.source,category:tnq_dashboard_itos.src_itos_hours_by_project
+#: model:tnq.dashboard.source,category:tnq_dashboard_itos.src_itos_hours_total
+#: model:tnq.dashboard.source,category:tnq_dashboard_itos.src_itos_projects_by_engagement
+msgid "Delivery"
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard,name:tnq_dashboard_itos.template_itos_delivery_leader
+msgid "Delivery leader"
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard.source,description:tnq_dashboard_itos.src_itos_assignments_active
+msgid "Distinct people currently on a billable assignment."
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard.source,name:tnq_dashboard_itos.src_itos_hours_total
+msgid "Logged hours"
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard.source,name:tnq_dashboard_itos.src_itos_hours_by_month
+msgid "Logged hours by month"
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard.source,name:tnq_dashboard_itos.src_itos_hours_by_project
+msgid "Logged hours by project"
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:ir.module.module,shortdesc:base.module_tnq_dashboard_itos
+msgid "Optimize Suite - IT Outsourcing dashboards"
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard,name:tnq_dashboard_itos.template_itos_people_skills
+msgid "People & skills"
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard.source,name:tnq_dashboard_itos.src_itos_assignments_active
+msgid "People on active assignments"
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard.source,name:tnq_dashboard_itos.src_itos_projects_by_engagement
+msgid "Projects by engagement type"
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard,description:tnq_dashboard_itos.template_itos_bu_manager
+msgid ""
+"Revenue, margins, loss-making projects, cost structure (per your gray-zone "
+"visibility), internal charges, utilization and KPI of your departments."
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard,description:tnq_dashboard_itos.template_itos_people_skills
+msgid ""
+"Skill coverage, levels, staffing by role and CV readiness (public project "
+"names)."
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard,description:tnq_dashboard_itos.template_itos_delivery_leader
+msgid "Team utilization, hours, staffing and KPI of the projects you lead."
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard.source,description:tnq_dashboard_itos.src_itos_hours_by_month
+msgid "Timesheet hours per month."
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard.source,description:tnq_dashboard_itos.src_itos_hours_by_project
+msgid "Timesheet hours per project in the period (your record rules apply)."
+msgstr ""
+
+#. module: tnq_dashboard_itos
+#: model:tnq.dashboard.source,description:tnq_dashboard_itos.src_itos_hours_total
+msgid ""
+"Total timesheet hours in the period, compared with the previous period."
+msgstr ""

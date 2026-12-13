@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="template_itos_delivery_leader" model="tnq.dashboard">
+        <field name="name">Delivery leader</field>
+        <field name="description">Team utilization, hours, staffing and KPI of the projects you lead.</field>
+        <field name="is_template" eval="True"/>
+        <field name="industry">it_outsourcing</field>
+        <field name="owner_id" ref="base.user_root"/>
+        <field name="date_range">last_month</field>
+        <field name="sequence">10</field>
+    </record>
+    <record id="template_itos_delivery_leader_item_1" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_delivery_leader"/>
+        <field name="source_id" ref="tnq_kpi.src_team_utilization"/>
+        <field name="display">auto</field>
+        <field name="x">0</field><field name="y">0</field><field name="w">3</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_delivery_leader_item_2" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_delivery_leader"/>
+        <field name="source_id" ref="src_itos_hours_total"/>
+        <field name="display">auto</field>
+        <field name="x">3</field><field name="y">0</field><field name="w">3</field><field name="h">2</field>
+    </record>
+    <record id="template_itos_delivery_leader_item_3" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_delivery_leader"/>
+        <field name="source_id" ref="src_itos_assignments_active"/>
+        <field name="display">auto</field>
+        <field name="x">3</field><field name="y">2</field><field name="w">3</field><field name="h">2</field>
+    </record>
+    <record id="template_itos_delivery_leader_item_4" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_delivery_leader"/>
+        <field name="source_id" ref="tnq_kpi.src_utilization_trend"/>
+        <field name="display">line</field>
+        <field name="x">6</field><field name="y">0</field><field name="w">6</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_delivery_leader_item_5" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_delivery_leader"/>
+        <field name="source_id" ref="src_itos_hours_by_project"/>
+        <field name="display">hbar</field>
+        <field name="x">0</field><field name="y">4</field><field name="w">6</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_delivery_leader_item_6" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_delivery_leader"/>
+        <field name="source_id" ref="src_itos_assignments_by_role"/>
+        <field name="display">doughnut</field>
+        <field name="x">6</field><field name="y">4</field><field name="w">3</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_delivery_leader_item_7" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_delivery_leader"/>
+        <field name="source_id" ref="tnq_kpi.src_grade_distribution"/>
+        <field name="display">pie</field>
+        <field name="x">9</field><field name="y">4</field><field name="w">3</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_delivery_leader_item_8" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_delivery_leader"/>
+        <field name="source_id" ref="tnq_finance.src_finance_gm_by_project"/>
+        <field name="display">bar</field>
+        <field name="x">0</field><field name="y">8</field><field name="w">12</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_bu_manager" model="tnq.dashboard">
+        <field name="name">Business unit manager</field>
+        <field name="description">Revenue, margins, loss-making projects, cost structure (per your gray-zone visibility), internal charges, utilization and KPI of your departments.</field>
+        <field name="is_template" eval="True"/>
+        <field name="industry">it_outsourcing</field>
+        <field name="owner_id" ref="base.user_root"/>
+        <field name="date_range">this_quarter</field>
+        <field name="sequence">20</field>
+    </record>
+    <record id="template_itos_bu_manager_item_1" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_bu_manager"/>
+        <field name="source_id" ref="tnq_finance.src_finance_revenue_per_head"/>
+        <field name="display">auto</field>
+        <field name="x">0</field><field name="y">0</field><field name="w">3</field><field name="h">2</field>
+    </record>
+    <record id="template_itos_bu_manager_item_2" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_bu_manager"/>
+        <field name="source_id" ref="src_itos_assignments_active"/>
+        <field name="display">auto</field>
+        <field name="x">0</field><field name="y">2</field><field name="w">3</field><field name="h">2</field>
+    </record>
+    <record id="template_itos_bu_manager_item_3" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_bu_manager"/>
+        <field name="source_id" ref="tnq_kpi.src_team_utilization"/>
+        <field name="display">auto</field>
+        <field name="x">3</field><field name="y">0</field><field name="w">3</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_bu_manager_item_4" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_bu_manager"/>
+        <field name="source_id" ref="tnq_finance.src_finance_revenue_by_month"/>
+        <field name="display">bar</field>
+        <field name="x">6</field><field name="y">0</field><field name="w">6</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_bu_manager_item_5" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_bu_manager"/>
+        <field name="source_id" ref="tnq_finance.src_finance_gm_by_project"/>
+        <field name="display">hbar</field>
+        <field name="x">0</field><field name="y">4</field><field name="w">6</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_bu_manager_item_6" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_bu_manager"/>
+        <field name="source_id" ref="tnq_finance.src_finance_cost_structure"/>
+        <field name="display">doughnut</field>
+        <field name="x">6</field><field name="y">4</field><field name="w">6</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_bu_manager_item_7" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_bu_manager"/>
+        <field name="source_id" ref="tnq_finance.src_finance_loss_projects"/>
+        <field name="display">table</field>
+        <field name="x">0</field><field name="y">8</field><field name="w">6</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_bu_manager_item_8" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_bu_manager"/>
+        <field name="source_id" ref="tnq_kpi.src_avg_score_by_department"/>
+        <field name="display">bar</field>
+        <field name="x">6</field><field name="y">8</field><field name="w">6</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_bu_manager_item_9" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_bu_manager"/>
+        <field name="source_id" ref="tnq_kpi.src_utilization_trend"/>
+        <field name="display">line</field>
+        <field name="x">0</field><field name="y">12</field><field name="w">8</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_bu_manager_item_10" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_bu_manager"/>
+        <field name="source_id" ref="tnq_skills_cv.src_people_headcount_by_level"/>
+        <field name="display">auto</field>
+        <field name="x">8</field><field name="y">12</field><field name="w">4</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_bu_manager_item_11" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_bu_manager"/>
+        <field name="source_id" ref="tnq_finance.src_finance_charges_by_item"/>
+        <field name="display">hbar</field>
+        <field name="x">0</field><field name="y">16</field><field name="w">6</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_cto_board" model="tnq.dashboard">
+        <field name="name">CTO / Board</field>
+        <field name="description">Company-wide revenue, cost structure, utilization, performance and skills.</field>
+        <field name="is_template" eval="True"/>
+        <field name="industry">it_outsourcing</field>
+        <field name="owner_id" ref="base.user_root"/>
+        <field name="date_range">this_year</field>
+        <field name="sequence">30</field>
+    </record>
+    <record id="template_itos_cto_board_item_1" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_cto_board"/>
+        <field name="source_id" ref="tnq_finance.src_finance_revenue_per_head"/>
+        <field name="display">auto</field>
+        <field name="x">0</field><field name="y">0</field><field name="w">3</field><field name="h">2</field>
+    </record>
+    <record id="template_itos_cto_board_item_2" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_cto_board"/>
+        <field name="source_id" ref="src_itos_assignments_active"/>
+        <field name="display">auto</field>
+        <field name="x">0</field><field name="y">2</field><field name="w">3</field><field name="h">2</field>
+    </record>
+    <record id="template_itos_cto_board_item_3" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_cto_board"/>
+        <field name="source_id" ref="tnq_kpi.src_team_utilization"/>
+        <field name="display">auto</field>
+        <field name="x">3</field><field name="y">0</field><field name="w">3</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_cto_board_item_4" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_cto_board"/>
+        <field name="source_id" ref="tnq_finance.src_finance_revenue_by_month"/>
+        <field name="display">area</field>
+        <field name="x">6</field><field name="y">0</field><field name="w">6</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_cto_board_item_5" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_cto_board"/>
+        <field name="source_id" ref="tnq_finance.src_finance_cost_structure"/>
+        <field name="display">doughnut</field>
+        <field name="x">0</field><field name="y">4</field><field name="w">4</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_cto_board_item_6" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_cto_board"/>
+        <field name="source_id" ref="tnq_finance.src_finance_gm_by_project"/>
+        <field name="display">hbar</field>
+        <field name="x">4</field><field name="y">4</field><field name="w">8</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_cto_board_item_7" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_cto_board"/>
+        <field name="source_id" ref="tnq_kpi.src_utilization_trend"/>
+        <field name="display">line</field>
+        <field name="x">0</field><field name="y">8</field><field name="w">6</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_cto_board_item_8" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_cto_board"/>
+        <field name="source_id" ref="tnq_kpi.src_grade_distribution"/>
+        <field name="display">pie</field>
+        <field name="x">6</field><field name="y">8</field><field name="w">3</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_cto_board_item_9" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_cto_board"/>
+        <field name="source_id" ref="src_itos_projects_by_engagement"/>
+        <field name="display">doughnut</field>
+        <field name="x">9</field><field name="y">8</field><field name="w">3</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_cto_board_item_10" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_cto_board"/>
+        <field name="source_id" ref="tnq_kpi.src_top_bottom_performers"/>
+        <field name="display">table</field>
+        <field name="x">0</field><field name="y">12</field><field name="w">6</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_cto_board_item_11" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_cto_board"/>
+        <field name="source_id" ref="tnq_skills_cv.src_people_top_skills"/>
+        <field name="display">hbar</field>
+        <field name="x">6</field><field name="y">12</field><field name="w">6</field><field name="h">4</field>
+    </record>
+    <record id="template_itos_people_skills" model="tnq.dashboard">
+        <field name="name">People &amp; skills</field>
+        <field name="description">Skill coverage, levels, staffing by role and CV readiness (public project names).</field>
+        <field name="is_template" eval="True"/>
+        <field name="industry">it_outsourcing</field>
+        <field name="owner_id" ref="base.user_root"/>
+        <field name="date_range">this_month</field>
+        <field name="sequence">40</field>
+    </record>
+    <record id="template_itos_people_skills_item_1" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_people_skills"/>
+        <field name="source_id" ref="tnq_skills_cv.src_people_missing_public_name"/>
+        <field name="display">auto</field>
+        <field name="x">0</field><field name="y">0</field><field name="w">3</field><field name="h">3</field>
+    </record>
+    <record id="template_itos_people_skills_item_2" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_people_skills"/>
+        <field name="source_id" ref="src_itos_assignments_active"/>
+        <field name="display">auto</field>
+        <field name="x">3</field><field name="y">0</field><field name="w">3</field><field name="h">3</field>
+    </record>
+    <record id="template_itos_people_skills_item_3" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_people_skills"/>
+        <field name="source_id" ref="src_itos_assignments_by_role"/>
+        <field name="display">doughnut</field>
+        <field name="x">6</field><field name="y">0</field><field name="w">6</field><field name="h">5</field>
+    </record>
+    <record id="template_itos_people_skills_item_4" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_people_skills"/>
+        <field name="source_id" ref="tnq_skills_cv.src_people_top_skills"/>
+        <field name="display">hbar</field>
+        <field name="x">0</field><field name="y">3</field><field name="w">6</field><field name="h">5</field>
+    </record>
+    <record id="template_itos_people_skills_item_5" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_people_skills"/>
+        <field name="source_id" ref="tnq_skills_cv.src_people_skill_distribution"/>
+        <field name="display">auto</field>
+        <field name="x">6</field><field name="y">5</field><field name="w">6</field><field name="h">5</field>
+    </record>
+    <record id="template_itos_people_skills_item_6" model="tnq.dashboard.item">
+        <field name="dashboard_id" ref="template_itos_people_skills"/>
+        <field name="source_id" ref="tnq_skills_cv.src_people_headcount_by_level"/>
+        <field name="display">auto</field>
+        <field name="x">0</field><field name="y">8</field><field name="w">6</field><field name="h">4</field>
+    </record>
+</odoo>

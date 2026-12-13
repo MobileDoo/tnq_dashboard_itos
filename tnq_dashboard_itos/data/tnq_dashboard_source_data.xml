@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="src_itos_hours_by_project" model="tnq.dashboard.source">
+        <field name="name">Logged hours by project</field>
+        <field name="code">itos.hours_by_project</field>
+        <field name="category">Delivery</field>
+        <field name="description">Timesheet hours per project in the period (your record rules apply).</field>
+        <field name="source_type">read_group</field>
+        <field name="res_model">account.analytic.line</field>
+        <field name="measure">unit_amount:sum</field>
+        <field name="payload_type">chart</field>
+        <field name="value_format">duration</field>
+        <field name="domain">[('project_id', '!=', False)]</field>
+        <field name="groupby">project_id</field>
+        <field name="date_field">date</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_leader'))]"/>
+    </record>
+    <record id="src_itos_hours_by_month" model="tnq.dashboard.source">
+        <field name="name">Logged hours by month</field>
+        <field name="code">itos.hours_by_month</field>
+        <field name="category">Delivery</field>
+        <field name="description">Timesheet hours per month.</field>
+        <field name="source_type">read_group</field>
+        <field name="res_model">account.analytic.line</field>
+        <field name="measure">unit_amount:sum</field>
+        <field name="payload_type">chart</field>
+        <field name="value_format">duration</field>
+        <field name="domain">[('project_id', '!=', False)]</field>
+        <field name="groupby">date:month</field>
+        <field name="date_field">date</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_leader'))]"/>
+    </record>
+    <record id="src_itos_hours_total" model="tnq.dashboard.source">
+        <field name="name">Logged hours</field>
+        <field name="code">itos.hours_total</field>
+        <field name="category">Delivery</field>
+        <field name="description">Total timesheet hours in the period, compared with the previous period.</field>
+        <field name="source_type">read_group</field>
+        <field name="res_model">account.analytic.line</field>
+        <field name="measure">unit_amount:sum</field>
+        <field name="payload_type">number</field>
+        <field name="value_format">duration</field>
+        <field name="domain">[('project_id', '!=', False)]</field>
+        <field name="date_field">date</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_member'))]"/>
+    </record>
+    <record id="src_itos_assignments_by_role" model="tnq.dashboard.source">
+        <field name="name">Active staffing by role</field>
+        <field name="code">itos.assignments_by_role</field>
+        <field name="category">Delivery</field>
+        <field name="description">Active project assignments per role.</field>
+        <field name="source_type">read_group</field>
+        <field name="res_model">tnq.project.assignment</field>
+        <field name="measure">__count</field>
+        <field name="payload_type">chart</field>
+        <field name="value_format">integer</field>
+        <field name="domain">[('state', '=', 'active')]</field>
+        <field name="groupby">role_id</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_leader'))]"/>
+    </record>
+    <record id="src_itos_assignments_active" model="tnq.dashboard.source">
+        <field name="name">People on active assignments</field>
+        <field name="code">itos.assignments_active</field>
+        <field name="category">Delivery</field>
+        <field name="description">Distinct people currently on a billable assignment.</field>
+        <field name="source_type">read_group</field>
+        <field name="res_model">tnq.project.assignment</field>
+        <field name="measure">employee_id:count_distinct</field>
+        <field name="payload_type">number</field>
+        <field name="value_format">integer</field>
+        <field name="domain">[('state', '=', 'active'), ('billable', '=', True)]</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_leader'))]"/>
+    </record>
+    <record id="src_itos_projects_by_engagement" model="tnq.dashboard.source">
+        <field name="name">Projects by engagement type</field>
+        <field name="code">itos.projects_by_engagement</field>
+        <field name="category">Delivery</field>
+        <field name="description">Active projects by contract type (T&amp;M, fixed price, ODC, internal).</field>
+        <field name="source_type">read_group</field>
+        <field name="res_model">project.project</field>
+        <field name="measure">__count</field>
+        <field name="payload_type">chart</field>
+        <field name="value_format">integer</field>
+        <field name="domain">[('is_template', '=', False)]</field>
+        <field name="groupby">engagement_type</field>
+        <field name="group_ids" eval="[(4, ref('tnq_base.group_manager'))]"/>
+    </record>
+</odoo>
